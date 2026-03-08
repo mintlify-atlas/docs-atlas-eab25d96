@@ -1,0 +1,114 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "IQKeyboardManager",
+  "projectDescription": "Codeless drop-in universal library that prevents keyboard from covering UITextField/UITextView in iOS apps",
+  "theme": "palm",
+  "primaryColor": "#242b2c",
+  "lightColor": "#040404",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/how-it-works",
+              "concepts/configuration",
+              "concepts/subspecs"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/basic-usage",
+              "guides/customization",
+              "guides/toolbar-configuration",
+              "guides/keyboard-appearance",
+              "guides/troubleshooting"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/manual-management",
+              "advanced/disable-enable",
+              "advanced/known-issues"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core",
+            "pages": [
+              "api/iqkeyboardmanager",
+              "api/configuration",
+              "api/extensions"
+            ]
+          },
+          {
+            "group": "Modules",
+            "pages": [
+              "api/appearance",
+              "api/toolbar",
+              "api/resign",
+              "api/textview"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Migration",
+        "groups": [
+          {
+            "group": "Version Guides",
+            "pages": [
+              "migration/v8",
+              "migration/v7",
+              "migration/v6",
+              "migration/v5",
+              "migration/v4",
+              "migration/v3",
+              "migration/v2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Zero-code keyboard management",
+    "Automatic text field positioning",
+    "Modular subspec architecture",
+    "Toolbar with Previous/Next/Done buttons",
+    "Keyboard appearance customization",
+    "Tap-to-dismiss keyboard",
+    "UITextView with placeholder support",
+    "Support for all orientations and devices"
+  ],
+  "publicApiSurface": [
+    "IQKeyboardManager.shared",
+    "IQKeyboardManager.isEnabled",
+    "IQKeyboardManager.keyboardDistance",
+    "IQKeyboardManager.enableAutoToolbar",
+    "IQKeyboardManager.resignOnTouchOutside",
+    "IQKeyboardManager.keyboardConfiguration",
+    "IQKeyboardAppearanceManager",
+    "IQKeyboardResignHandler",
+    "UIView.iq.distanceFromKeyboard",
+    "UIScrollView.iq.enableMode",
+    "UIScrollView.iq.restoreContentOffset"
+  ]
+}
